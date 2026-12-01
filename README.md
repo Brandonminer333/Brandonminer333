@@ -1,12 +1,12 @@
 # Hi, I'm Brandon Miner
 
-**Data Scientist** — Building data systems and ML products end-to-end.
+**Data Scientist** — Data Scientist with 2+ years of experience building end-to-end data pipelines, ML triage systems, and HIPAA/FERPA-aware analytics for nonprofit and civil rights teams.
 
 Based in **Oakland, CA**.
 
 - [GitHub](https://github.com/Brandonminer333)
 - [Portfolio](https://brandonminer.com)
-- [LinkedIn](www.linkedin.com/in/brandon-miner-3x3)
+- [LinkedIn](https://www.linkedin.com/in/brandon-miner-3x3)
 
 ---
 
