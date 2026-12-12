@@ -19,7 +19,7 @@ I'm currently focused on the **Case Management System**. This is a HIPAA-aligned
 ## What I've Done
 
 - **Expanded Learning Attendance Tracker**
-  - This is a Automated ETL pipeline that pulls afterschool attendance from OUSD's Tableau dashboards, validates and reshapes it, and publishes aggregate-only CSVs that load into Zoho on a schedule.
+  - This is a Automated ETL pipeline that pulls afterschool attendance from OUSD Tableau dashboards, validates and reshapes it, and publishes aggregate-only CSVs for scheduled Zoho imports.
 
 - **Body-Worn Camera Traffic Stop Auditor**
   - This is a self-hosted full-stack platform that ingests, stores, retrieves, and processes large batches of body-worn camera video for compliance review.
